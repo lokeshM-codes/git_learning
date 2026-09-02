@@ -1,0 +1,13 @@
+Hello, I am learning stash 
+there are commands: 
+
+/* git stash */
+git stash
+git stash pop     # it will pop(remove) of latest stash and restore changes or you can pop a specific stash 'git stash pop stash{1}'
+git stash clear	  # it will delete all stash objects
+git stash list    # it will show all stash list
+git stash apply   # bring back and keep in stash
+git stash drop    # drop the specific stash
+
+git stash push -- file1.txt file2.txt  								# to stash a specific file 
+git stash push -m "my file is stashed" -- file1.txt or git stash -m "my first file stashed"  	# to give name to stash   
